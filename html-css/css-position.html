@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Position</title>
+        <link rel="stylesheet" href="styles/css-position.css" >
+    </head>
+    <body style="padding-bottom: 1000px; padding-top: 50px; padding-left: 75px;">
+        <div style="
+            background-color: black; 
+            color: white; 
+            height: 50px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            ">
+            header
+        </div>
+
+        <div style="
+            background-color: green; 
+            color: white; 
+            width: 75px;
+            position: fixed;
+            top: 50px;
+            left: 0;
+            bottom: 0;
+            ">
+            Left Sidebar
+        </div>
+
+        <div style="
+            background-color: green; 
+            color: white; 
+            width: 75px;
+            position: fixed;
+            top: 50px;
+            right: 0;
+            bottom: 0;
+            ">
+            Right Sidebar
+        </div>
+
+        <div style="
+            background-color: blue;
+            position: absolute;
+            right: 83px;">
+            Absolute
+        </div>
+
+        <div style="
+            background-color: blue;
+            position: absolute;
+            right: 83px;
+            bottom: 8px;">
+            Absolute
+        </div>
+
+        <div style="
+            background-color: gray;
+            position: fixed;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: -100;">
+            Absolute
+        </div>
+
+        <div style="
+            background-color: lightblue; 
+            width: 300px; 
+            height: 300px;">
+            div 1
+        </div>
+        <div style="
+            background-color: lightpink; 
+            width: 300px; 
+            height: 300px;
+            position: relative;">
+            div 2
+            <div style="
+                background-color: blue;
+                position: absolute;
+                right: 10px;
+                bottom: 10px">
+                Absolute
+            </div>
+        </div>
+
+        <div style="
+            background-color: rgb(255, 251, 251);
+            width: 320px;
+            height: 200px;
+            position: fixed;
+            right: 80px;
+            top: 250px;
+        ">
+            <div style="
+                position: absolute;
+                color: white;
+                background-color: black;
+                padding: 3px 7px;
+                border-radius: 20px;
+                top:-12px;
+                left: -12px;
+            ">X</div>
+            <div style="
+                background-color: black;
+                color: white;
+                position: absolute;
+                padding: 2px 5px;
+                border-radius: 3px;
+                bottom: 5px;
+                right: 5px;
+            ">
+                14:50
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,46 @@
+body {
+    font-family: 'Roboto', 'Arial';
+}
+
+.product-card {
+    width: 300px;
+    height: 400px;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.product-image {
+    margin: 10px;
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+}
+
+.discount {
+    position: absolute;
+    top: 20px;
+    right: 0;
+    color: white;
+    background-color: black;
+    padding: 3px 8px;
+    font-size: 13px;
+}
+
+.add-to-cart-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(0,0,0,0.1);
+    height: 30%;
+}
+
+.add-to-cart-button {
+    background-color: white;
+    border: 1px solid black;
+    padding: 8px 15px;
+}

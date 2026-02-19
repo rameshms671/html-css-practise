@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Youtube Clone</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet">
+
+        <link rel="stylesheet" href="styles/general.css">
+        <link rel="stylesheet" href="styles/header.css">
+        <link rel="stylesheet" href="styles/sidebar.css">
+        <link rel="stylesheet" href="styles/main.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <div class="header-container">
+                <div class="logo-section">
+                    <img class="hamburger-menu" src="icons/hamburger-menu.svg">
+                    <img class="youtube-logo" src="icons/youtube-logo.svg">
+                </div>
+                <div class="search-section">
+                    <input type="text" class="search-input" placeholder="Search" />
+                    <button class="search-button">
+                        <img class="search-icon" src="icons/search.svg" />
+                    </button>
+                    <button class="voice-search-button">
+                        <img class="voice-search-icon" src="icons/voice-search-icon.svg" />
+                    </button>
+                </div>
+                <div class="profile-section">
+                    <button class="create-button">
+                        <img src="icons/create.svg" />
+                        <span>Create</span>
+                    </button>
+                    <div class="notifications-icon-container">
+                        <img class="notifications-icon" src="icons/notifications.svg">
+                    </div>
+                    <img class="my-channel-picture" src="channel-images/chase.jpg">
+                </div>
+            </div>
+            <div class="header-filters">
+                <div class="header-filters-container">
+                    <button class="filter-button header-filters-active">All</button>
+                    <button class="filter-button">Music</button>
+                    <button class="filter-button">Gaming</button>
+                    <button class="filter-button">News</button>
+                    <button class="filter-button">Movies</button>
+                    <button class="filter-button">Live</button>
+                    <button class="filter-button">Fashion & Beauty</button>
+                    <button class="filter-button">Learning</button>
+                    <button class="filter-button">Sports</button>
+                    <button class="filter-button">Comedy</button>
+                    <button class="filter-button">Cricket</button>
+                    <button class="filter-button">React</button>
+                    <button class="filter-button">HTML & CSS</button>
+                    <button class="filter-button">Puppies</button>
+                    <button class="filter-button">Drama</button>
+                    <button class="filter-button">Series</button>
+                    <button class="filter-button">React</button>
+                    <button class="filter-button">HTML & CSS</button>
+                    <button class="filter-button">Puppies</button>
+                    <button class="filter-button">Drama</button>
+                    <button class="filter-button">Series</button>
+                </div>
+                <div class="scroll-indicator">
+                    <img class="scroll-icon" src="icons/right-arrow.svg" />
+                </div>
+            </div>
+        </header>
+
+        <nav class="navbar">
+            <div class="navbar-section-container">
+                <div class="navbar-section">
+                    <a class="navbar-link-active" href="#">
+                        <img src="icons/home.svg">
+                        <span class="navbar-link-text">Home</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/shorts.svg">
+                        <span class="navbar-link-text">Shorts</span>
+                    </a>
+                </div>
+                <div class="navbar-section">
+                    <a class="section-category-link" href="#">
+                        <span class="section-category-link-text">Subscriptions</span>
+                        <img class="section-category-link-icon" src="icons/right-arrow.svg">
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img class="subscriptions-channel-image" src="channel-images/warner-brothers.jpg">
+                        <span class="navbar-link-text">WB Kids</span>
+                        <img class="subscriptions-live-icon" src="icons/live.svg">
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img class="subscriptions-channel-image" src="channel-images/baby-bus.jpg">
+                        <span class="navbar-link-text">BabyBus - Kids</span>
+                        <img class="subscriptions-live-icon" src="icons/live.svg">
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img class="subscriptions-channel-image" src="channel-images/nature-relaxation.jpg">
+                        <span class="navbar-link-text">Nature Relaxation</span>
+                        <img class="subscriptions-live-icon" src="icons/live.svg">
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img class="subscriptions-channel-image" src="channel-images/toddler-fun-learning.jpg">
+                        <span class="navbar-link-text">Toddler Fun Learning</span>
+                        <img class="subscriptions-live-icon" src="icons/live.svg">
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img class="subscriptions-channel-image" src="channel-images/jio-hotstar.jpg">
+                        <span class="navbar-link-text">Jio Hotstar</span>
+                        <img class="subscriptions-live-icon" src="icons/live.svg">
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img class="subscriptions-channel-image" src="channel-images/aha-kids.jpg">
+                        <span class="navbar-link-text">AHA Kids</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img class="subscriptions-channel-image" src="channel-images/wyngx.jpg">
+                        <span class="navbar-link-text">Wyngx</span>
+                        <span class="subscriptions-dot-icon"></span>
+                    </a>
+                    <button class="show-more-button">
+                        <img src="icons/down-arrow.svg">
+                        <span class="navbar-link-text">Show more</span>
+                    </button>
+                </div>
+                <div class="navbar-section">
+                    <a class="section-category-link" href="#">
+                        <span class="section-category-link-text">You</span>
+                        <img class="section-category-link-icon" src="icons/right-arrow.svg">
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/history.svg">
+                        <span class="navbar-link-text">History</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/playlists.svg">
+                        <span class="navbar-link-text">Playlists</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/watch-later.svg">
+                        <span class="navbar-link-text">Watch later</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/liked-videos.svg">
+                        <span class="navbar-link-text">Liked videos</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/your-videos.svg">
+                        <span class="navbar-link-text">Your videos</span>
+                    </a>
+                    <button class="show-more-button">
+                        <img src="icons/down-arrow.svg">
+                        <span class="navbar-link-text">Show more</span>
+                    </button>
+                </div>
+                <div class="navbar-section">
+                    <a class="section-category-link" href="#">
+                        <span class="section-category-link-text">Explore</span>
+                        <img class="section-category-link-icon" src="icons/right-arrow.svg">
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/shopping.svg">
+                        <span class="navbar-link-text">Shopping</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/music.svg">
+                        <span class="navbar-link-text">Music</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/movies.svg">
+                        <span class="navbar-link-text">Movies</span>
+                    </a>
+                    <button class="show-more-button">
+                        <img src="icons/down-arrow.svg">
+                        <span class="navbar-link-text">Show more</span>
+                    </button>
+                </div>
+                <div class="navbar-section">
+                    <span class="more-from-youtube-text">More from YouTube</span>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/youtube-premium.svg">
+                        <span class="navbar-link-text">YouTube Premium</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/youtube-studio.svg">
+                        <span class="navbar-link-text">YouTube Studio</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/youtube-music.svg">
+                        <span class="navbar-link-text">YouTube Music</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/youtube-kids.svg">
+                        <span class="navbar-link-text">YouTube Kids</span>
+                    </a>
+                </div>
+                <div class="navbar-section">
+                    <a class="navbar-link" href="#">
+                        <img src="icons/settings.svg">
+                        <span class="navbar-link-text">Settings</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/report-history.svg">
+                        <span class="navbar-link-text">Report history</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/help.svg">
+                        <span class="navbar-link-text">Help</span>
+                    </a>
+                    <a class="navbar-link" href="#">
+                        <img src="icons/send-feedback.svg">
+                        <span class="navbar-link-text">Send feedback</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="footer-section">
+                    <a class="footer-link" href="#">About</a>
+                    <a class="footer-link" href="#">Press</a>
+                    <a class="footer-link" href="#">Copyright</a>
+                    <a class="footer-link" href="#">Contact us</a>
+                    <a class="footer-link" href="#">Creators</a>
+                    <a class="footer-link" href="#">Advertise</a>
+                    <a class="footer-link" href="#">Developers</a>
+                </div>
+                <div>
+                    <a class="footer-link" href="#">Terms</a>
+                    <a class="footer-link" href="#">Privacy</a>
+                    <a class="footer-link" href="#">Policy & Safety</a>
+                </div>
+                <div>
+                    <a class="footer-link" href="#">How YouTube works</a>
+                </div>
+                <div>
+                    <a class="footer-link" href="#">Test new features</a>
+                </div>
+                <div class="copy-right">© 2025 Google LLC</div>
+            </div>
+        </nav>
+
+        <main>
+            <div class="main-container">
+                <div class="video-preview-container">
+                    <div class="video-preview-thumbnail">
+                        <img class="thumbnail-image" src="thumbnail/netflix-thumbnail.jpg">
+                    </div>
+                    <div class="video-preview-information">
+                        <div class="channel-image-section">
+                            <img class="channel-image" src="channel-images/netflix.jpg">
+                        </div>
+                        <div class="video-description-section">
+                            <p class="video-title">Stranger things 5 | Official Trailer | Netflix</p>
+                            <p class="channel-name"><span>Netflix</span><img src="icons/verified.svg"></p>
+                            <p class="views-count">22M views &#183; 1 month ago</p>
+                        </div>
+                        <div class="more-options-sections">
+                            <img class="more-options-icon" src="icons/more-options.svg">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-preview-container">
+                    <div class="video-preview-thumbnail">
+                        <img class="thumbnail-image" src="thumbnail/netflix-thumbnail.jpg">
+                    </div>
+                    <div class="video-preview-information">
+                        <div class="channel-image-section">
+                            <img class="channel-image" src="channel-images/netflix.jpg">
+                        </div>
+                        <div class="video-description-section">
+                            <p class="video-title">Stranger things 5 | Official Trailer | Netflix</p>
+                            <p class="channel-name"><span>Netflix</span><img src="icons/verified.svg"></p>
+                            <p class="views-count">22M views &#183; 1 month ago</p>
+                        </div>
+                        <div class="more-options-sections">
+                            <img class="more-options-icon" src="icons/more-options.svg">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-preview-container">
+                    <div class="video-preview-thumbnail">
+                        <img class="thumbnail-image" src="thumbnail/netflix-thumbnail.jpg">
+                    </div>
+                    <div class="video-preview-information">
+                        <div class="channel-image-section">
+                            <img class="channel-image" src="channel-images/netflix.jpg">
+                        </div>
+                        <div class="video-description-section">
+                            <p class="video-title">Stranger things 5 | Official Trailer | Netflix</p>
+                            <p class="channel-name"><span>Netflix</span><img src="icons/verified.svg"></p>
+                            <p class="views-count">22M views &#183; 1 month ago</p>
+                        </div>
+                        <div class="more-options-sections">
+                            <img class="more-options-icon" src="icons/more-options.svg">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-preview-container">
+                    <div class="video-preview-thumbnail">
+                        <img class="thumbnail-image" src="thumbnail/netflix-thumbnail.jpg">
+                    </div>
+                    <div class="video-preview-information">
+                        <div class="channel-image-section">
+                            <img class="channel-image" src="channel-images/netflix.jpg">
+                        </div>
+                        <div class="video-description-section">
+                            <p class="video-title">Stranger things 5 | Official Trailer | Netflix</p>
+                            <p class="channel-name"><span>Netflix</span><img src="icons/verified.svg"></p>
+                            <p class="views-count">22M views &#183; 1 month ago</p>
+                        </div>
+                        <div class="more-options-sections">
+                            <img class="more-options-icon" src="icons/more-options.svg">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-preview-container">
+                    <div class="video-preview-thumbnail">
+                        <img class="thumbnail-image" src="thumbnail/netflix-thumbnail.jpg">
+                    </div>
+                    <div class="video-preview-information">
+                        <div class="channel-image-section">
+                            <img class="channel-image" src="channel-images/netflix.jpg">
+                        </div>
+                        <div class="video-description-section">
+                            <p class="video-title">Stranger things 5 | Official Trailer | Netflix</p>
+                            <p class="channel-name"><span>Netflix</span><img src="icons/verified.svg"></p>
+                            <p class="views-count">22M views &#183; 1 month ago</p>
+                        </div>
+                        <div class="more-options-sections">
+                            <img class="more-options-icon" src="icons/more-options.svg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>

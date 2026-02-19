@@ -1,0 +1,68 @@
+body {
+    font-family: Arial;
+}
+
+div {
+    margin-bottom: 50px;
+    padding: 50px;
+}
+
+.page-navigation-button {
+    font-size: 16px;
+    padding: 10px 10px;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.page-navigation-link {
+    margin-left: 4px;
+    margin-right: 4px;
+    font-size: 16px;
+}
+
+.stretch-button {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: padding 0.2s ease;
+}
+
+.stretch-button:hover {
+    padding: 20px 40px;
+}
+
+.shadow-button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: all 0.1s ease;
+}
+
+.shadow-button:active {
+    margin-left: 4px;
+    margin-top: 4px;
+    box-shadow: none;
+}
+
+.number-button {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 0px 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.number-button:hover {
+    margin: 0px 0px;
+    padding: 10px 30px;
+}

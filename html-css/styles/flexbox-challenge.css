@@ -1,0 +1,239 @@
+body {
+    font-family: Roboto;
+}
+
+p {
+    margin: 0;
+}
+
+.dashboard {
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 300px;
+    margin-bottom: 50px;
+}
+
+.notification-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 20px;
+}
+
+.notification-text {
+    font-size: 14px;
+}
+
+.notification-bubble {
+    font-size: 12px;
+    font-weight: bold;
+    background-color: rgb(55, 114, 250);
+    color: white;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    padding-left: 7px;
+    padding-right: 7px;
+    border-radius: 10px;
+}
+
+.header-bar {
+    background-color: rgb(115, 84, 173);
+    display: flex;
+    height: 40px;
+    align-items: center;
+    width: 600px;
+    margin-bottom: 50px;
+}
+
+.home-section {
+    width: 50px;
+    color: white;
+    font-size: 16px;
+    padding-left: 10px;
+}
+
+.search-section {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-text {
+    width: 75%;
+    height: 20px;
+    border-radius: 10px;
+    font-size: 12px;
+    padding-left: 10px;
+    border: none;
+}
+
+.search-text:focus {
+    outline: none;
+}
+
+.download-section {
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.download-button {
+    background-color: rgb(115, 84, 173);
+    border: 1px solid white;
+    color: white;
+    font-size: 14px;
+    padding: 5px 10px;
+    margin-right: 7px;
+}
+
+.profiles-container {
+    margin-bottom: 50px;
+}
+
+.profile-card {
+    display: flex;
+    width: 400px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.profile-image-section {
+    width: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    object-fit: cover;
+}
+
+.profile-name-section {
+    flex-grow: 1;
+}
+
+.profile-name {
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.profile-desc {
+    color: rgb(96,96,96);
+    font-size: 13px;
+    margin-bottom: 2px;
+}
+
+.profile-popularity {
+    color: rgb(96,96,96);
+    font-size: 12px;
+}
+
+.follow-section {
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.follow-button {
+    background-color: rgb(65, 147, 240);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin-right: 10px;
+}
+
+.mailbox-container {
+    width: 350px;
+    box-shadow: 0px 0px 5px rgb(0,0,0,0.2);
+    margin-bottom: 50px;
+}
+
+.mailbox-header {
+    color: rgb(96,96,96);
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.message-card {
+    display: flex;
+    padding: 10px 0px
+}
+
+.message-sender-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.message-sent-time {
+    color: rgb(150,150,150);
+    font-size: 12px;
+}
+
+.message-sender,
+.message-subject {
+    font-weight: 900;
+}
+
+.message-preview {
+    color: rgb(96,96,96);
+    font-size: 13px;
+}
+
+.twitter-container {
+    display: flex;
+    width: 500px;
+}
+
+.profile-section {
+    width: 75px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+
+.posted-by {
+    font-weight: bold;
+}
+
+.posted-by-span {
+    color: rgb(150,150,150);
+    font-weight: normal;
+}
+
+.post-content {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.post-video-link {
+    margin-top: 15px;
+    display: flex;
+    border: 1px solid rgb(200,200,200);
+    border-radius: 10px;
+}
+
+.video-preview {
+    width: 100px;
+    background-color: rgb(230,230,230);
+    border-radius: 10px 0px 0px 10px;
+}
+
+.video-description {
+    padding: 10px;
+    font-size: 13px;
+}
+
+.video-link {
+    color: rgb(150, 150, 150);
+    font-size: 13px;
+    text-decoration: none;
+}

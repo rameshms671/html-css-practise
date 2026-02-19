@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Flex Box Challenge</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles/flexbox-challenge.css" >
+    </head>
+    <body style="padding-bottom: 1000px;">
+        <div class="dashboard">
+            <div class="notification-card">
+                <p class="notification-text">Home</p>
+                <p class="notification-bubble">14</p>
+            </div>
+            <div class="notification-card">
+                <p class="notification-text">Notifications</p>
+                <p class="notification-bubble">3</p>
+            </div>
+            <div class="notification-card">
+                <p class="notification-text">Messages</p>
+                <p class="notification-bubble">5</p>
+            </div>
+        </div>
+
+        <div class="header-bar">
+            <div class="home-section">
+                Home
+            </div>
+            <div class="search-section">
+                <input class="search-text" type="text" placeholder="Search" />
+            </div>
+            <div class="download-section">
+                <button class="download-button">Download</button>
+            </div>
+        </div>
+        <div class="profiles-container">
+            <div class="profile-card">
+                <div class="profile-image-section">
+                    <img class="profile-image" src="images/chase.jpg">
+                </div>
+                <div class="profile-name-section">
+                    <p class="profile-name">Chase</p>
+                    <p class="profile-desc">Police</p>
+                    <p class="profile-popularity">Popular</p>
+                </div>
+                <div class="follow-section">
+                    <button class="follow-button">Follow</button>
+                </div>
+            </div>
+            <div class="profile-card">
+                <div class="profile-image-section">
+                    <img class="profile-image" src="images/rubble.jpg">
+                </div>
+                <div class="profile-name-section">
+                    <p class="profile-name">Rubble</p>
+                    <p class="profile-desc">Engineer</p>
+                    <p class="profile-popularity">Popular</p>
+                </div>
+                <div class="follow-section">
+                    <button class="follow-button">Follow</button>
+                </div>
+            </div>
+            <div class="profile-card">
+                <div class="profile-image-section">
+                    <img class="profile-image" src="images/marshall.jpg">
+                </div>
+                <div class="profile-name-section">
+                    <p class="profile-name">Marshall</p>
+                    <p class="profile-desc">Fire Fighter</p>
+                    <p class="profile-popularity">Popular</p>
+                </div>
+                <div class="follow-section">
+                    <button class="follow-button">Follow</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="mailbox-container">
+            <p class="mailbox-header">ALL INBOXES</p>
+            <div class="message-card">
+                <div class="profile-image-section">
+                    <img class="profile-image" src="images/chase.jpg">
+                </div>
+                <div class="message-section">
+                    <div class="message-sender-section">
+                        <p class="message-sender">Chewy Promotions</p>
+                        <p class="message-sent-time">4:58 PM</p>
+                    </div>
+                    
+                    <p class="message-subject">Biggest sales of the year!</p>
+                    <p class="message-preview">Hey there! We're writing to tell you about our...</p>
+                </div>
+            </div>
+            <div class="message-card">
+                <div class="profile-image-section">
+                    <img class="profile-image" src="images/marshall.jpg">
+                </div>
+                <div class="message-section">
+                    <div class="message-sender-section">
+                        <p class="message-sender">Chewy Promotions</p>
+                        <p class="message-sent-time">4:58 PM</p>
+                    </div>
+                    
+                    <p class="message-subject">Biggest sales of the year!</p>
+                    <p class="message-preview">Hey there! We're writing to tell you about our...</p>
+                </div>
+            </div>
+            <div class="message-card">
+                <div class="profile-image-section">
+                    <img class="profile-image" src="images/rubble.jpg">
+                </div>
+                <div class="message-section">
+                    <div class="message-sender-section">
+                        <p class="message-sender">Chewy Promotions</p>
+                        <p class="message-sent-time">4:58 PM</p>
+                    </div>
+                    
+                    <p class="message-subject">Biggest sales of the year!</p>
+                    <p class="message-preview">Hey there! We're writing to tell you about our...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="twitter-container">
+            <div class="profile-section">
+                <img class="profile-image" src="images/chase.jpg">
+            </div>
+            <div class="post-section">
+                <div class="posted-by">supersimple.dev <span class="posted-by-span">@SuperSimpleDev</span></div>
+                <div class="post-content">What is backend web development? A complete overview. New video is up!</div>
+                <div class="post-video-link">
+                    <div class="video-preview">
+                    </div>
+                    <div class="video-description">
+                        <p class="video-link">youtube.com</p>
+                        <p>Backend web development - a complete overview (2021)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

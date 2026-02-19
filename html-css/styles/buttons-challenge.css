@@ -1,0 +1,124 @@
+.request-button {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    border-style: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.request-button:hover {
+    opacity: 0.8;
+}
+
+.add-to-cart-button {
+    background-color: rgb(255, 216, 20);
+    border-style: none;
+    padding: 10px 50px;
+    border-radius: 17.5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.add-to-cart-button:hover {
+    background-color: rgb(255, 206, 20);
+}
+
+.sign-up-button {
+    background-color: rgb(46, 164, 79);
+    color: rgb(255, 255, 255);
+    border-style: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease;
+}
+
+.sign-up-button:hover {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.bootstrap-button-section {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.get-started-button {
+    background-color: rgb(121, 82, 179);
+    color: rgb(255, 255, 255);
+    border-style: none;
+    border-radius: 3px;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.get-started-button:hover {
+    background-color: rgb(101, 62, 159);
+}
+
+.download-button {
+    background-color: rgb(255, 255, 255);
+    color: rgb(108, 117, 125);
+    border-width: 1px;
+    border-radius: 3px;
+    border-color: rgb(108, 117, 125);
+    border-style: solid;
+    padding: 9px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: all 0.2s ease;
+}
+
+.download-button:hover {
+    background-color: rgb(108, 117, 125);
+    color: white;
+}
+
+.linkedin-button-section {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.apply-button {
+    background-color: rgb(10, 102, 194);
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 17.5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.apply-button:hover {
+    background-color: rgb(0, 62, 154);
+}
+
+.save-button {
+    background-color: rgb(255, 255, 255);
+    color: rgb(10, 102, 194);
+    font-size: 14px;
+    font-weight: bold;
+    padding: 9px 20px;
+    border-radius: 17.5px;
+    border: solid;
+    border-width: 1px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.save-button:hover {
+    background-color: rgb(175, 207, 255);
+    border-width: 1.5px;
+    padding: 8.5px 20px;
+}

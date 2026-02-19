@@ -1,0 +1,34 @@
+.js-todo-list,
+.todo-input-container {
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap: 20px;
+  grid-row-end: 20px;
+  margin-bottom: 10px;
+}
+
+.todo-input {
+  padding-left: 8px;
+  font-size: 14px;
+}
+
+.todo-date {
+  padding-left: 8px;
+  font-size: 14px;
+}
+
+.add-button {
+  background-color: green;
+  color: white;
+  border: none;
+  height: 40px;
+  cursor: pointer;
+}
+
+.delete-button {
+  background-color: rgb(125, 0, 0);
+  color: white;
+  border: none;
+  height: 40px;
+  cursor: pointer;
+}

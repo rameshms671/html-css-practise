@@ -1,0 +1,105 @@
+body {
+    margin: 10px 10px;
+}
+
+.mb-50 {
+    margin-bottom: 50px;
+}
+
+.border {
+    border-style: solid;
+    border-color: red;
+    border-width: 2px;
+}
+
+.chase-1 {
+    width: 200px;
+    border-radius: 20px;
+}
+
+.cover {
+    width: 250px;
+    height:250px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.cover-full {
+    width: 250px;
+    height:250px;
+    object-fit: contain;
+}
+
+.chase-circle {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 100px;
+}
+
+.search-1 {
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid rgb(96,96,96);
+}
+
+.search-2 {
+    min-width: 250px;
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    box-shadow:  0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.linkedin-signup {
+    width: 300px;
+    font-family: Arial;
+}
+
+.label-1 {
+    display: block;
+    font-size: 14px;
+}
+
+.input-1 {
+    padding: 5px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.para-1 {
+    font-size: 12px;
+}
+
+.join-button {
+    background-color: rgb(46, 96, 203);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    width: 100%;
+}
+
+.twitter-profile-pic {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50px;
+    vertical-align: middle;
+}
+
+.tweet-text-box {
+    border: none;
+    vertical-align: middle;
+}
+
+.tweet-button {
+    background-color: rgb(52, 126, 237);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 30px;
+    vertical-align: middle;
+}

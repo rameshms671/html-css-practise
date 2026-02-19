@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>TODO List</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body onload="renderTodoList()">
+    <h1>Todo List</h1>
+    <div class="todo-input-container">
+      <input class="js-todo-input todo-input" type="text" placeholder="Type a task todo" />
+      <input class="js-todo-date todo-date" type="date" />
+      <button class="add-button" onclick="addTodoTask()">Add</button>
+    </div>
+    <div class="js-todo-list"></div>
+    <script src="scripts.js"></script>
+  </body>
+</html>

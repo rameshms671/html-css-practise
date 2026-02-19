@@ -1,0 +1,80 @@
+.main-container {
+  margin-top: 120px;
+  margin-left: 250px;
+  margin-right: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  row-gap: 40px;
+  column-gap: 10px;
+}
+
+.video-preview-container {
+  max-width: 400px;
+}
+
+.thumbnail-image {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.video-preview-information {
+  display: flex;
+  margin-top: 8px;
+}
+
+.channel-image-section {
+  width: 10%;
+}
+
+.channel-image{
+  width: 90%;
+  border-radius: 100%;
+}
+
+.video-description-section {
+  margin-left: 8px;
+}
+
+.video-title {
+  font-weight: 600;
+}
+
+.channel-name {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.channel-name span {
+  font-size: 14px;
+  color: rgb(110, 110, 110);
+}
+
+.channel-name img {
+  width: 15px;
+}
+
+.views-count {
+  font-size: 14px;
+  color: rgb(110, 110, 110);
+  margin-top: 5px;
+}
+
+.more-options-sections {
+  margin-left: auto;
+}
+
+.more-options-icon {
+  padding: 8px;
+  margin-top: -8px;
+  cursor: pointer;
+}
+
+.more-options-icon:hover {
+  background-color: rgba(0,0,0,0.1);
+  border-radius: 50%;
+}
+
+
+

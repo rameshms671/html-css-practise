@@ -1,0 +1,80 @@
+.back-to-amazon-link {
+    color: rgb(0, 113, 133);
+    transition: color 0.2s ease;
+}
+
+.back-to-amazon-link:hover {
+    color: rgb(255, 164, 28)
+}
+
+.item-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.item-card {
+    margin: 10px;
+    border-width: 1px;
+    border-style: solid;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.item-header {
+    margin-top: 0px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.item-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(0, 118, 0)
+}
+
+.item-delivery-text {
+    font-size: 18px;
+}
+
+.add-to-cart-button {
+    background-color: rgb(255, 216, 20);
+    border: none;
+    border-radius: 14px;
+    height: 28px;
+    width: 100px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.add-to-cart-button:hover {
+    background-color: rgb(255, 206, 20);
+}
+
+.add-to-cart-button:active {
+    opacity: 0.6;
+}
+
+.buy-now-button {
+    background-color: rgb(255, 164, 28);
+    border: none;
+    border-radius: 14px;
+    height: 28px;
+    width: 100px;
+    font-size: 14px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.buy-now-button:hover {
+    background-color: rgb(255, 154, 28);
+}
+
+.buy-now-button:active {
+    opacity: 0.6;
+}

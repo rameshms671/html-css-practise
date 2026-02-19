@@ -1,0 +1,197 @@
+.mt-100 {
+    margin-top: 100px;
+}
+
+.mb-100 {
+    margin-bottom: 100px;
+}
+
+.first-para {
+    font-family: Tahoma;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.second-section p {
+    font-family: Arial;
+}
+
+.second-para-one {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 0px;
+}
+
+.second-para-two {
+    font-size: 18px;
+    color: rgb(235, 0, 0);
+    margin-top: 10px;
+}
+
+.third-section p {
+    font-family: Verdana;
+}
+
+.third-para-one {
+    font-weight: bold;
+    margin-bottom: 0px;
+}
+
+.third-para-two {
+    font-size: 14px;
+    color: rgb(96, 96, 96);
+    margin-top: 4px;
+    margin-bottom: 0px;
+}
+
+.third-para-three {
+    font-size: 14px;
+    width: 260px;
+    line-height: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.get-started-button {
+    background-color: rgb(28, 118, 52);
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.fourth-section p {
+    font-family: Arial;
+}
+
+.fourth-para-one {
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.fourth-para-two {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 15px
+}
+
+.fourth-para-three {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 15px;
+    color: rgb(99, 135, 215);
+}
+
+.fifth-section {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.fifth-section p {
+    font-family: Arial;
+    text-align: center;
+}
+
+.fifth-para-one {
+    color: red;
+    font-size: 12px;
+    margin-bottom: 0px;
+}
+
+.fifth-para-two {
+    font-weight: bold;
+    margin-bottom: 0px;
+    margin-top: 5px;
+}
+
+.fifth-para-three {
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 0px;
+    margin-top: 5px;
+}
+
+.fifth-para-four {
+    font-size: 12px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.buy-button {
+    width: fit-content;
+    max-width: 100%;
+    background-color: rgb(0, 90, 224);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 13px;
+    cursor: pointer;
+}
+
+.sixth-section p {
+    font-family: Arial;
+}
+
+.sixth-para-one {
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+
+.sixth-para-one-span {
+    font-size: 12px;
+    color: rgb(96,96,96);
+}
+
+.sixth-para-two {
+    font-size: 12px;
+    color: rgb(28, 118, 52);
+    margin-top: 5px;
+    margin-bottom: 0px;
+}
+
+.sixth-para-three{
+    font-size: 12px;
+    color: rgb(96, 96, 96);
+    margin-top: 5px;
+    margin-bottom: 0px;
+}
+
+.sixth-para-three-span {
+    color: rgb(200, 0, 0);
+}
+
+.seventh-section p {
+    font-family: Arial;
+}
+
+.seventh-para-one {
+    font-size: 16px;
+    margin-bottom: 0px;
+    font-weight: bold;
+}
+
+.seventh-para-one-span {
+    color: rgb(96,96,96);
+    font-weight: 100;
+}
+
+.seventh-para-two {
+    font-size: 16px;
+    margin-bottom: 0px;
+    margin-top: 10px;
+}
+
+.seventh-para-three {
+    font-size: 16px;
+    margin-bottom: 0px;
+    margin-top: 20px;
+}
+
+.seventh-para-three-span {
+    color: rgb(44, 154, 195);
+}
